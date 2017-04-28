@@ -11,6 +11,6 @@
 ## Babel
 ![](https://raw.githubusercontent.com/babel/logo/master/babel.png)
 
-## E6
+## ES6
 
 ![](http://www.cuelogic.com/blog/wp-content/uploads/2016/04/Advantages-of-JavaScript-ES6-over-ES51.jpg)
