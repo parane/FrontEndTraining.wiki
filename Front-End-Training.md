@@ -15,8 +15,11 @@ Action:
 you need webpack and babel transpiler
 
 so please refer following branch.
+
 **Master** : Setup Webpack 
+
 **webpack-dev-server** : Babel Loader for working with ES6 
+
 
 
 
